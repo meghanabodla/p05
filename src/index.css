@@ -1,0 +1,6 @@
+html, body, #root{  /*root is an id not a tag not a class.so,we use */
+margin: 0;
+width: 100%;
+height: 100%;
+background: #ccc;
+}
